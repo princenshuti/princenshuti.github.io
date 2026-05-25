@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Redirecting…</title>
+  <style>
+    body { margin: 0; display: flex; align-items: center; justify-content: center;
+           height: 100vh; font-family: sans-serif; background: #f5f3ee; }
+    p { color: #666; font-size: 14px; }
+  </style>
+  <script>
+    // Supabase auth emails redirect to princenshuti.github.io/#token or /#error
+    // This page catches those and forwards them to the actual app at /imari-portfolio/
+    (function () {
+      var hash = window.location.hash;
+      var search = window.location.search;
+      var base = 'https://princenshuti.github.io/imari-portfolio/';
+
+      // Always redirect — carry hash and search params to the app
+      var dest = base + search + hash;
+      window.location.replace(dest);
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirecting to Imali…</p>
+</body>
+</html>
